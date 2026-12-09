@@ -28,10 +28,16 @@ services:
       - aether-network
       - mailcowdockerized_mailcow-network
 
-  # Current Hugo rollback baseline. Replace only with the separately approved
-  # immutable Codex release digest; the broad workflow does not deploy Codex.
+  # Verified accepted static release; the broad workflow does not deploy Codex.
+  # The previous Hugo image and complete configuration are retained for rollback.
   arcanecodex:
-    image: ghcr.io/kungfusaini/arcanecodex@sha256:aecb9885a06f26f4c501c15d8096e6fed711097a04f778300d7dfd3db14ad969
+    image: ghcr.io/kungfusaini/arcanecodex@sha256:c47f9637970c2aff94b349face620b8e749d080ed74b1d9b717a94b0026cf7cb
+    platform: linux/arm64
+    read_only: true
+    entrypoint: ["nginx"]
+    command: ["-g", "daemon off;"]
+    tmpfs: ["/var/cache/nginx", "/var/run", "/tmp"]
+    security_opt: ["no-new-privileges:true"]
     networks:
       - aether-network
 

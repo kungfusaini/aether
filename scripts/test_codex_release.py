@@ -28,6 +28,12 @@ class CodexBoundary(unittest.TestCase):
         self.assertEqual(codex['container_name'], 'arcanecodex')
         self.assertEqual(set(codex['networks']), {'aether-network'})
         self.assertEqual(codex['restart'], 'unless-stopped')
+        self.assertEqual(codex['platform'], 'linux/arm64')
+        self.assertTrue(codex['read_only'])
+        self.assertEqual(codex['entrypoint'], ['nginx'])
+        self.assertEqual(codex['command'], ['-g', 'daemon off;'])
+        self.assertEqual(set(codex['tmpfs']), {'/var/cache/nginx','/var/run','/tmp'})
+        self.assertEqual(codex['security_opt'], ['no-new-privileges:true'])
         for key in ('build', 'volumes', 'ports', 'depends_on', 'environment'):
             self.assertFalse(codex.get(key), key)
 
