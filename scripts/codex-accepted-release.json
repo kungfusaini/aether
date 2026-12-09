@@ -1,0 +1,13 @@
+{
+  "repository": "ghcr.io/kungfusaini/arcanecodex",
+  "tag": "accepted-8771759-20261209",
+  "archive": "/var/www/containers/.codex-release/20261209-0e6cce8/accepted/image.tar",
+  "archiveSha256": "beb8e041834046101a649c4b7a9de699aea00554a51680803906c006249aa70f",
+  "imageConfigId": "sha256:3808156985a4f015a5cbeb247b9ecfc416a56fbbe3c6e5ab05ba995b013137a9",
+  "codeCommit": "87717597579d3710321a20f1b9dce4cf570c39fb",
+  "platform": "linux/arm64",
+  "artifactManifestHash": "b45c2047d8616cdde689d1575b988e7245d0d243dce9523cb4f222071b025803",
+  "packagedNginxConfigHash": "3e5e03531c3e9b079d6fa211e37d245a5612038ca478e1f1526ae3205b4213b9",
+  "oldHugoImageId": "sha256:a6a4ba891c6e5526dd1fbb5e17f62a88c5220b94e82a8df05045b66f9aa1e9ad",
+  "sshHostKey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN3/KZQjRJljtr9+E0AcyLG6RsD7CWwqGoGSjTgLZZW/"
+}
