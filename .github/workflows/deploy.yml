@@ -3,8 +3,6 @@ name: Deploy to Aether
 on:
   push:
     branches: [ main ]
-  repository_dispatch:
-    types: [arcanecodex-updated]
 
 jobs:
   build-and-deploy:
@@ -54,22 +52,8 @@ jobs:
         platforms: linux/arm64
         tags: ghcr.io/kungfusaini/gateway:latest
 
-    - name: Checkout latest arcanecodex content
-      uses: actions/checkout@v4
-      with:
-        repository: kungfusaini/arcane-codex
-        path: ./arcanecodex-latest
-        token: ${{ secrets.GITHUB_TOKEN }}
-        submodules: recursive
-
-    - name: Build and push arcanecodex image
-      uses: docker/build-push-action@v5
-      with:
-        context: ./arcanecodex-latest
-        file: ./arcanecodex-latest/Dockerfile.prod
-        push: true
-        platforms: linux/arm64
-        tags: ghcr.io/kungfusaini/arcanecodex:latest
+    # Codex is released separately from an accepted static artifact and pinned
+    # image digest. Do not rebuild default-branch content or roll it out here.
 
     - name: Build and push bucketbot image
       uses: docker/build-push-action@v5
@@ -177,7 +161,7 @@ jobs:
                         -f docker-compose-prod.yml \
                         -f docker-compose-mailcow.yml \
                         -f docker-compose-plausible.yml \
-                        pull reliqdigital reliqstudios vulkan ao3 arcanecodex \
+                        pull reliqdigital reliqstudios vulkan ao3 \
                              sumeetsaini_com card plausible_db plausible_events_db \
                              plausible reliqlabs gateway goblinbot bucketbot
 
@@ -202,7 +186,6 @@ jobs:
           docker compose $COMPOSE_FILES up -d --no-deps --scale gateway=1 gateway
           docker compose $COMPOSE_FILES up -d --no-deps --scale vulkan=1 vulkan
           docker compose $COMPOSE_FILES up -d --no-deps --scale sumeetsaini_com=1 sumeetsaini_com
-          docker compose $COMPOSE_FILES up -d --no-deps --scale arcanecodex=1 arcanecodex
           docker compose $COMPOSE_FILES up -d --no-deps --scale bucketbot=1 bucketbot
           docker compose $COMPOSE_FILES up -d --no-deps --scale goblinbot=1 goblinbot
           docker compose $COMPOSE_FILES up -d --no-deps --scale ao3=1 ao3

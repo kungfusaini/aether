@@ -28,8 +28,10 @@ services:
       - aether-network
       - mailcowdockerized_mailcow-network
 
+  # Current Hugo rollback baseline. Replace only with the separately approved
+  # immutable Codex release digest; the broad workflow does not deploy Codex.
   arcanecodex:
-    image: ghcr.io/kungfusaini/arcanecodex:latest
+    image: ghcr.io/kungfusaini/arcanecodex@sha256:aecb9885a06f26f4c501c15d8096e6fed711097a04f778300d7dfd3db14ad969
     networks:
       - aether-network
 
