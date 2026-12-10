@@ -1,6 +1,48 @@
 # Codex release ownership
 
-## Current accepted release — book placements, 10 December 2026
+## Current accepted release — homepage divider, 10 December 2026
+
+The user-approved homepage divider is live at https://arcanecodex.dev/: code
+`b4c9c33adb967738a812b75630e23a0ca1e02709`, manifest
+`79bc5b7344a73689b73c8a86f347dc915df2695e90360b48bc3e30b34edf2dc9`, immutable image
+`ghcr.io/kungfusaini/arcanecodex@sha256:0ff182f117b928e1214a5f9da4a23f50cce3cc2781694136ef1968f507d2c181`,
+config `sha256:82fbcadf281852275baaeafd16aaaf8d8f3d8d6320e67fa6524ece78ae4192ef`.
+[Scoped publisher 48520332483](https://github.com/kungfusaini/aether/actions/runs/48520332483)
+delivered the exact accepted artifact without rebuilding or refreshing private content.
+Production commit `ed9a618726bc86ce244985e9635bd99faa48dd01` changes only the Codex
+image and preserves newer upstream Babbi configuration. The broad workflow was
+disabled/waited, explicit skip-ci commits installed and verified, then restored.
+
+All 62 public browser cases passed (16.7 minutes), including five new divider
+cases at 320–1440px, with full 79-route/324-reference/194-redirect/privacy/feed/CORS
+checks. Independent public hashes verify 836 unchanged raw files, the one exact
+previously pinned Cloudflare-managed robots response, and 81 canonical HTML
+responses. Analytics script GET is unchanged and signup OPTIONS remains 204;
+no real subscription or event ingestion. Native ARM64 staging first verified all
+837 image files, configuration and eight focused browser cases.
+
+The first public verification attempt exposed unreachable IPv6 upstreams and
+connection timeouts in the laptop's verification proxy, and the current book
+release was restored with its complete hardened configuration. The unchanged
+image passed a fresh transaction using a current DNS-verified public IPv4 address
+and upstream keepalive; Host/SNI/certificate verification, no-cache policy and
+write/egress guards remain intact. No application rebuild, assertion removal,
+CDN purge or production network/crawler change. Failed evidence is retained.
+The controller additionally revalidates all persisted Compose inputs before
+confirmation; seven mocked regressions pass. Confirmation precedes timer disarm.
+
+Final active container `d91a8943697c2090e6eef9a78babdd53023ea1bef2b6a6a84c919f8f9263cfd8`
+is read-only, with three tmpfs paths, no private mounts, no-new-privileges and the
+existing network. All 35 pre-existing sibling containers and the other three
+Compose files are unchanged; gateway received only a graceful config-tested reload.
+The immediate rollback is e419/config709, including its full hardened service,
+image tag/archive and all four configuration backups at
+`/var/www/containers/.codex-release/20261210-divider-b4c9c33/`.
+Older c47 and original Hugo recovery material remain retained. No pruning.
+The fresh transaction is `publication-retry1`; its rollback timer is inactive.
+Parent Arcane records: TASK-43 and snapshots/divider-publication-20261210.
+
+## Historical accepted release — book placements, 10 December 2026
 
 The approved book-placement artifact is live: code `3d0024c7c6428e152f3715bd9c8ecf8dc8e44a0b`,
 manifest `0ea9c12b9b6c47c5fce90bb84f791de66fe6765116d0a36d8708510620a9be82`,
