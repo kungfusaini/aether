@@ -1,13 +1,13 @@
 {
   "repository": "ghcr.io/kungfusaini/arcanecodex",
-  "tag": "accepted-3d0024c-20261209",
-  "archive": "/var/www/containers/.codex-release/20261209-books-3d0024c/accepted/image.tar",
-  "archiveSha256": "0f5747af309dc81402b6ee4d52a3f096351681e445ad98091e182572c5c2195f",
-  "imageConfigId": "sha256:709540b190a81b7705c86983b0ae44be8a4595f48e805c4e11ec8e4d039e0a53",
-  "codeCommit": "3d0024c7c6428e152f3715bd9c8ecf8dc8e44a0b",
+  "tag": "accepted-b4c9c33-20261210",
+  "archive": "/var/www/containers/.codex-release/20261210-divider-b4c9c33/accepted/image.tar",
+  "archiveSha256": "7d51aa88ef1547dbdfe484e9984e2030d062728501caf264e32e2c9b56125445",
+  "imageConfigId": "sha256:82fbcadf281852275baaeafd16aaaf8d8f3d8d6320e67fa6524ece78ae4192ef",
+  "codeCommit": "b4c9c33adb967738a812b75630e23a0ca1e02709",
   "platform": "linux/arm64",
-  "artifactManifestHash": "0ea9c12b9b6c47c5fce90bb84f791de66fe6765116d0a36d8708510620a9be82",
+  "artifactManifestHash": "79bc5b7344a73689b73c8a86f347dc915df2695e90360b48bc3e30b34edf2dc9",
   "packagedNginxConfigHash": "3e5e03531c3e9b079d6fa211e37d245a5612038ca478e1f1526ae3205b4213b9",
-  "oldHugoImageId": "sha256:3808156985a4f015a5cbeb247b9ecfc416a56fbbe3c6e5ab05ba995b013137a9",
+  "oldHugoImageId": "sha256:709540b190a81b7705c86983b0ae44be8a4595f48e805c4e11ec8e4d039e0a53",
   "sshHostKey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN3/KZQjRJljtr9+E0AcyLG6RsD7CWwqGoGSjTgLZZW/"
 }
