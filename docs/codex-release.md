@@ -1,5 +1,35 @@
 # Codex release ownership
 
+## Current accepted release — book placements, 10 December 2026
+
+The approved book-placement artifact is live: code `3d0024c7c6428e152f3715bd9c8ecf8dc8e44a0b`,
+manifest `0ea9c12b9b6c47c5fce90bb84f791de66fe6765116d0a36d8708510620a9be82`,
+image `ghcr.io/kungfusaini/arcanecodex@sha256:e419a78931d16aeb03fbe49fdc4efc205f36aee9e7a10d3ec5617f64a7ea7af6`,
+config `sha256:709540b190a81b7705c86983b0ae44be8a4595f48e805c4e11ec8e4d039e0a53`.
+[Scoped registry delivery](https://github.com/kungfusaini/aether/actions/runs/48434341619)
+verified the exact existing artifact, not a rebuild. Deployment configuration is
+`f72bb027898c4c0d2cccebbdfe1808ca139c5d6f`; only Codex's image changed.
+
+All 57 public browser cases and full route/privacy checks pass. Independent public
+byte verification covers 836 byte-identical files, 81 canonical HTML responses,
+and one explicitly pinned edge-managed robots.txt response. Cloudflare's existing
+managed prefix and complete public response are hash-pinned, and its 68-byte
+origin suffix matches the accepted robots file exactly. No general hash stripping,
+crawler-policy change or cache purge. The initial strict audit rejected that
+pre-existing edge transform and actually restored c47/full configuration; the
+same image then passed the narrowly corrected audit. Recovery evidence is retained.
+All 34 pre-existing sibling container IDs remained unchanged. Confirmation was
+persisted before the retry rollback timer was disarmed.
+
+The previous accepted c47/config380 site is now the immediate rollback, including
+its **complete hardened service configuration**, image tag/archive and all four
+Compose files at `/var/www/containers/.codex-release/20261209-books-3d0024c/`.
+Restore that full configuration, not the original Hugo-era writable settings.
+Original Hugo image/archive/configs at the first-cutover path remain retained too.
+No real subscription/mail test or analytics event was sent; public analytics
+script GET and signup OPTIONS routing probes passed unchanged. The browser audit
+uses a read-only verified-public-TLS loopback proxy with tracking/writes blocked.
+
 Codex now has a separate accepted-artifact release path. The broad deploy workflow
 must not receive its content-update dispatch, build its default branch, publish a
 mutable Codex tag, pull it, or recreate its service. All other workflow behaviour
@@ -8,8 +38,8 @@ siblings' broad rollout. Codex-only source installation must disable/wait, push
 with skip-ci, verify the explicit commit, and restore the original workflow state.
 
 `docker-compose-prod.yml` now pins the verified accepted static ARM64 release,
-with a read-only root and only ephemeral Nginx write paths. Publication was
-separately approved and verified on 9 December 2026. Preserve the existing
+with a read-only root and only ephemeral Nginx write paths. Publication requires
+separate explicit approval and verification, including for later metadata releases. Preserve the existing
 `arcanecodex` service name, `aether-network`, gateway TLS/analytics/signup routes,
 and the complete old Compose configuration for rollback.
 
@@ -20,7 +50,7 @@ publish, or activate this Aether change. The final cutover needs an explicitly
 approved graceful gateway reload to refresh its static upstream DNS, not a gateway
 rebuild/restart. Never prune the old image or redeploy unrelated services.
 
-## Verified first cutover — 9 December 2026
+## Historical first cutover — 9 December 2026
 
 The exact accepted code `87717597579d3710321a20f1b9dce4cf570c39fb`, artifact
 `b45c2047d8616cdde689d1575b988e7245d0d243dce9523cb4f222071b025803`, is live at
@@ -82,11 +112,12 @@ digest/runtime settings in production source, then updates Codex only and perfor
 the separately approved graceful gateway reload plus external verification. Keep
 the actual old image/archive and full old configuration for rollback.
 
-The committed publisher lock is deliberately specific to this initial cutover
-and expects the old Hugo baseline still to be live. Re-running it after cutover
-must fail closed; do not change the baseline just to bypass that guard. A future
-accepted release requires separately reviewed image/source/input/baseline locks
-and publication approval. The ongoing public build remains independently usable
+Each committed publisher lock is specific to its reviewed release and positively
+verified live baseline. The historical `oldHugoImageId` field now denotes that
+reviewed baseline (c47/config380 for the book release), not permission to disable
+the check. Re-running after a successful switch must fail closed. Do not change
+the baseline merely to bypass the guard: a new release requires explicit approval,
+reviewed exact image/source/input/baseline locks and native verification first. The ongoing public build remains independently usable
 and produces only unaccepted candidates.
 
 Publisher checks (no network or publication):
