@@ -1,13 +1,13 @@
 {
   "repository": "ghcr.io/kungfusaini/arcanecodex",
-  "tag": "accepted-b4c9c33-20261210",
-  "archive": "/var/www/containers/.codex-release/20261210-divider-b4c9c33/accepted/image.tar",
-  "archiveSha256": "7d51aa88ef1547dbdfe484e9984e2030d062728501caf264e32e2c9b56125445",
-  "imageConfigId": "sha256:82fbcadf281852275baaeafd16aaaf8d8f3d8d6320e67fa6524ece78ae4192ef",
-  "codeCommit": "b4c9c33adb967738a812b75630e23a0ca1e02709",
+  "tag": "accepted-418413d-20261215",
+  "archive": "/var/www/containers/.codex-release/20261215-music-418413d/accepted/image.tar",
+  "archiveSha256": "70a01eee9d93784891668cef7e19cb19d433e4461dd2a0baa55dde903d389c17",
+  "imageConfigId": "sha256:f4390211fa237bd70c1c8e25265e15f195df17cf25e5826f6debd7273dd20931",
+  "codeCommit": "418413d04db0339792315203f316c4cd5502de67",
   "platform": "linux/arm64",
-  "artifactManifestHash": "79bc5b7344a73689b73c8a86f347dc915df2695e90360b48bc3e30b34edf2dc9",
+  "artifactManifestHash": "46f89a58734991f21abd77d8af0440261caef412b9767b7e407ea1e6eea03949",
   "packagedNginxConfigHash": "3e5e03531c3e9b079d6fa211e37d245a5612038ca478e1f1526ae3205b4213b9",
-  "oldHugoImageId": "sha256:709540b190a81b7705c86983b0ae44be8a4595f48e805c4e11ec8e4d039e0a53",
+  "oldHugoImageId": "sha256:82fbcadf281852275baaeafd16aaaf8d8f3d8d6320e67fa6524ece78ae4192ef",
   "sshHostKey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN3/KZQjRJljtr9+E0AcyLG6RsD7CWwqGoGSjTgLZZW/"
 }
