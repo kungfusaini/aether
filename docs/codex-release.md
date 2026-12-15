@@ -1,6 +1,50 @@
 # Codex release ownership
 
-## Current accepted release — homepage divider, 10 December 2026
+## Current accepted release — Music Player, 15 December 2026
+
+The approved slim Music Player is live at https://arcanecodex.dev/drive/:
+orange play/pause, in-button waiting spinner, quiet original YouTube attribution,
+and inline music-note timestamp links. Only the saved `Listen With Me` heading
+was removed from Drive; its title, recording, other writing and timestamps remain.
+The separately approved https://arcanecodex.dev/discovery.json endpoint is live.
+
+Exact code `418413d04db0339792315203f316c4cd5502de67`, manifest
+`46f89a58734991f21abd77d8af0440261caef412b9767b7e407ea1e6eea03949`, immutable image
+`ghcr.io/kungfusaini/arcanecodex@sha256:32e70eb62e84c475ddb3c65a75295255fa2e7f89b260adf30e6e3e71af180b0e`,
+config `sha256:f4390211fa237bd70c1c8e25265e15f195df17cf25e5826f6debd7273dd20931`.
+[Scoped publisher 49552519395](https://github.com/kungfusaini/aether/actions/runs/49552519395)
+delivered the exact native-verified ARM64 CI image; no local site rebuild or
+unrelated private content repin. Production commit
+`696b8e80af13d6b95fae061f9f1f9e71edc657d5` changes only Codex's image and preserves
+all newer upstream sibling fields. Broad CI was disabled/waited, only explicit
+skip-ci path overlays were installed, then its original active state restored.
+Unrelated local Aether history and dirty submodule pointers were not uploaded.
+
+Real public HTTPS passed all 62 browser cases and full 79-route/324-reference/
+194-redirect/privacy/feed/CORS checks. All 838 served files are verified:
+837 raw files byte-identical to the accepted image plus the exact existing
+Cloudflare-managed robots response, and 81 canonical HTML hashes. Public cohort remains 32 readers and
+11 catalogue-only entries. Automated browsing used a read-only, verified-public-TLS
+IPv4 loopback proxy with egress/writes blocked and signup mocks retained; separate
+public stats-script GET is unchanged and signup OPTIONS is 204. No real subscription
+or deliberate analytics ingestion was tested. The existing original-recording
+2:27 YouTube provider failure remains separately unresolved.
+
+Active container `7d60372c4cdfc73543222ce5915c992fb2d9058b642e87cc91ad78459fb3df74`
+is read-only, no-new-privileges, with only `/tmp`, `/var/cache/nginx` and `/var/run`
+tmpfs paths, no private mounts, and the existing `aether-network`. All 38 pre-existing
+sibling container IDs and other three Compose files are unchanged; gateway received
+only a config-tested graceful reload. Public confirmation was persisted before
+disarming the independent rollback timer.
+
+Immediate rollback is the prior divider image `0ff182f`/config `82fbcad`, including
+the exact image tag/archive and all four complete hardened Compose files at
+`/var/www/containers/.codex-release/20261215-music-418413d/`.
+Older recovery images/evidence remain retained; no pruning. Stream evidence:
+Arcane Codex / Music Player, TASK-7 and snapshots/music-release-418413d;
+full public audit at `music-public-https-32e70eb-20261215` in the local release cache.
+
+## Historical accepted release — homepage divider, 10 December 2026
 
 The user-approved homepage divider is live at https://arcanecodex.dev/: code
 `b4c9c33adb967738a812b75630e23a0ca1e02709`, manifest
