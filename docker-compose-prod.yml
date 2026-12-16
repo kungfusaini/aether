@@ -31,7 +31,7 @@ services:
   # Verified accepted static release; the broad workflow does not deploy Codex.
   # The previous Hugo image and complete configuration are retained for rollback.
   arcanecodex:
-    image: ghcr.io/kungfusaini/arcanecodex@sha256:32a525525fb69f470083ee49aae45dfb475aceebc70882ff1b17831e0568da14
+    image: ghcr.io/kungfusaini/arcanecodex@sha256:faed3bf4cceffb6483b4b2822874a337e919d2ad31f0ad224388b1611c03cf14
     platform: linux/arm64
     read_only: true
     entrypoint: ["nginx"]
