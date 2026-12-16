@@ -1,6 +1,59 @@
 # Codex release ownership
 
-## Current accepted release — Music Player, 15 December 2026
+## Verified release — writing Space membership, 16 December 2026
+
+The approved feed-only release was confirmed live at https://arcanecodex.dev/index.json.
+This is its retained acceptance record; a subsequent approved release may supersede it.
+All 33 existing records retain their exact fields and order, with additive
+`primarySpace`: 16 `art-and-culture`, 9 `matrix`, 7 `fieldnotes`, and `null`
+for About. The discovery feed and current Music Player release are preserved;
+Classical Music content and unreleased listening controls are not included.
+
+Isolated source `e741b0372e5437499edb9b4dbceef53b15790611` is the previous live
+`418413d` source plus only the feed change. Its approved public-input payload is
+byte-identical to the previous release; only the code binding differs. Input
+SHA256 `7dc9600eb2b5d7fcdb59052ed4bac0dc7c7e2a5b4f9e85b4826d8ef47402cfe1`;
+[native ARM64 build 49781398704](https://github.com/kungfusaini/arcane-codex/actions/runs/49781398704).
+
+Manifest `1068b09b52618c8bfd1f138ad1f79b4c75fa87cdf5c3753d062c726156f21fac`;
+immutable image
+`ghcr.io/kungfusaini/arcanecodex@sha256:32a525525fb69f470083ee49aae45dfb475aceebc70882ff1b17831e0568da14`;
+image config `sha256:b7d7513b0f36f76c08efea288f658a41c617f6ac646af3c07ea6f5dc3cb0eefb`.
+[Scoped publisher 49787068201](https://github.com/kungfusaini/aether/actions/runs/49787068201)
+delivered the exact verified image archive without rebuilding; temporary registry
+authentication was removed. Production commit
+`0619dcb58f1621feb10d850e7f6b822076ba8f71` changes only Codex's image and preserves
+all current upstream sibling fields. The broad workflow was disabled/waited,
+explicit skip-ci scoped overlays installed and verified, then its active state
+restored. No broad deployment or unrelated local history was uploaded.
+
+Real public HTTPS passed all 62 browser cases and full 79-route/324-reference/
+194-redirect/privacy/feed/CORS verification. All 838 served files are verified:
+837 raw byte-identical files plus the exact existing Cloudflare-managed robots
+response, and 81 canonical HTML hashes. The actual public JSON matches the native
+accepted feed byte-for-byte, preserving every previous field. Verification uses
+a read-only IPv4 keepalive proxy with verified public TLS and blocked writes,
+tracking and third-party egress; signup tests retain their mocks. Separate public
+analytics script GET is unchanged and signup OPTIONS is 204. No actual subscriber
+or deliberate analytics event was created, no CDN purge or private repin occurred.
+
+Active container `a100ae9f427e08a3398f82235b8c47b7eab2a0a2e09ef73b931531c5c7a6d24d`
+is read-only/no-new-privileges, with only `/tmp`, `/var/cache/nginx`, `/var/run`
+tmpfs and no private mounts. All 39 pre-existing sibling container IDs and the
+other three Compose files are unchanged. Gateway received only a config-tested
+graceful reload. Canonical production persistence was verified before switching
+and again before confirmation; the controller requires the matching source
+receipt. Confirmation was persisted before disarming automatic rollback.
+
+Immediate rollback is the prior Music Player image `32e70eb`/config `f439021`,
+with its exact image tag/archive and all four complete hardened Compose backups at
+`/var/www/containers/.codex-release/20261216-writing-space-e741b03/`.
+Older recovery images and evidence remain retained; no pruning.
+Arcane Codex parent TASK-47 holds the release result. Local evidence is retained
+and pinned under `writing-space-feed-e741b03-20261216` and
+`writing-space-public-https-32a5255-20261216` in the public release cache.
+
+## Historical accepted release — Music Player, 15 December 2026
 
 The approved slim Music Player is live at https://arcanecodex.dev/drive/:
 orange play/pause, in-button waiting spinner, quiet original YouTube attribution,
