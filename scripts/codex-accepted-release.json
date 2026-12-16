@@ -1,13 +1,13 @@
 {
   "repository": "ghcr.io/kungfusaini/arcanecodex",
-  "tag": "accepted-e741b03-20261216",
-  "archive": "/var/www/containers/.codex-release/20261216-writing-space-e741b03/accepted/image.tar",
-  "archiveSha256": "729d99e1ce8b51274ebdae8db8323cb88780eab3b061be56366200ef2f25692b",
-  "imageConfigId": "sha256:b7d7513b0f36f76c08efea288f658a41c617f6ac646af3c07ea6f5dc3cb0eefb",
-  "codeCommit": "e741b0372e5437499edb9b4dbceef53b15790611",
+  "tag": "accepted-d6f0253-20261216",
+  "archive": "/var/www/containers/.codex-release/20261216-classical-d6f0253/accepted/image.tar",
+  "archiveSha256": "7d00cbaab0939175386f2c004cc13066656147fd469608e1204f80d869cd05b7",
+  "imageConfigId": "sha256:91e58c292d8f6a462797cfa051f1e6d0fde5c5069c1e8c8b5924a834f370c5af",
+  "codeCommit": "d6f02537e6f524ad0406de88978e8f275dbb92df",
   "platform": "linux/arm64",
-  "artifactManifestHash": "1068b09b52618c8bfd1f138ad1f79b4c75fa87cdf5c3753d062c726156f21fac",
-  "packagedNginxConfigHash": "3e5e03531c3e9b079d6fa211e37d245a5612038ca478e1f1526ae3205b4213b9",
-  "oldHugoImageId": "sha256:f4390211fa237bd70c1c8e25265e15f195df17cf25e5826f6debd7273dd20931",
+  "artifactManifestHash": "be5ed27f6840ca440b02cced1691107981c79f895092b79fb5c1d672c99cbf03",
+  "packagedNginxConfigHash": "4ad25d288b733827a41a622d8219673433870f97e69d9161b10d6caf4d67d2f3",
+  "oldHugoImageId": "sha256:b7d7513b0f36f76c08efea288f658a41c617f6ac646af3c07ea6f5dc3cb0eefb",
   "sshHostKey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN3/KZQjRJljtr9+E0AcyLG6RsD7CWwqGoGSjTgLZZW/"
 }
