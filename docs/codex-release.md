@@ -1,5 +1,51 @@
 # Codex release ownership
 
+## Current accepted release — Classical Music, 16 December 2026
+
+[Journey Through Classical Music](https://arcanecodex.dev/journey-through-classical-music/)
+is live with its selected artwork, writing, both playlists, and the shared
+147-work timeline. Four recording links match the previously approved playlist
+replacements. All 49 previously selected documents remain unchanged; all 33
+previous feed records (including Space membership), discovery, legacy URLs,
+Music Player and sibling services are preserved. Private data remains excluded.
+
+Exact source `d6f02537e6f524ad0406de88978e8f275dbb92df`, input
+`7cfea3edf64b9c9bbc000a9e9a37d60742658bdb293930f5af7ab3621e541aa7`, manifest
+`be5ed27f6840ca440b02cced1691107981c79f895092b79fb5c1d672c99cbf03`;
+[native ARM64 build 49786972011](https://github.com/kungfusaini/arcane-codex/actions/runs/49786972011).
+[Scoped publisher 49791367196](https://github.com/kungfusaini/aether/actions/runs/49791367196)
+delivered immutable image
+`ghcr.io/kungfusaini/arcanecodex@sha256:faed3bf4cceffb6483b4b2822874a337e919d2ad31f0ad224388b1611c03cf14`,
+config `sha256:91e58c292d8f6a462797cfa051f1e6d0fde5c5069c1e8c8b5924a834f370c5af`.
+Production source `4ed2d256107a60db528a610afe575857e20c9c3f` changes only Codex's
+image and preserves the parent feed release's documentation. Controlled source
+installation retained broad CI protection and unrelated local history.
+
+Native verification passes 58 unit tests, typecheck, 16 Python boundary tests,
+the full browser regression suite, and 11 focused staged-browser cases including
+all 147 guides/images at 320/390/1440. Final server-side public HTTPS verification
+checks all 997 served files (996 byte-identical plus the exact existing managed
+robots response), 82 canonical HTML bodies, 80 routes, 476 references, 196 redirect
+checks, privacy/feeds/CORS, unchanged analytics-script GET and signup OPTIONS 204.
+No real subscriptions or analytics events. Final acceptance uses exact public
+byte identity of the native-validated UI; **no completed public-browser matrix is
+claimed**. Laptop network/verification-proxy failures caused earlier safe
+rollbacks; their evidence is retained. No website rebuild or content/hash exception
+was used to bypass them.
+
+The independent server transaction is confirmed at
+`/var/www/containers/.codex-release/20261216-classical-d6f0253/publication-server/`;
+public evidence is in the adjacent `server-audit/`. Active container
+`ef743e8c14e6520ba83a6bddfcb8b3c9aea1d04ab4f197cf9cbac65653f235ab` is read-only,
+with no-new-privileges and only ephemeral tmpfs writes; all 40 pre-existing sibling
+container IDs were preserved at switch. Gateway received only a tested graceful
+reload. Confirmation was persisted before disarming the rollback timer.
+
+Immediate rollback is the confirmed parent writing-feed image `32a5255`/config
+`b7d7513`, with its image archive and all four complete Compose files retained at
+`/var/www/containers/.codex-release/20261216-classical-d6f0253/`.
+Older recoveries and failed attempts remain retained; no pruning.
+
 ## Verified release — writing Space membership, 16 December 2026
 
 The approved feed-only release was confirmed live at https://arcanecodex.dev/index.json.
