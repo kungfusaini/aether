@@ -1,6 +1,58 @@
 # Codex release ownership
 
-## Current accepted release — Classical Music, 16 December 2026
+## Current accepted release — editorial dates and full main, 16 December 2026
+
+The full committed-main release is live. It preserves the Classical Music reader,
+147-work timeline, listening controls, all selected writing/media, and the
+34-record Space-aware feed. Only three author-selected editorial dates change:
+Artists First? — 22 June 2026; Drive — 6 September 2026; AI Emoji Generator —
+15 December 2026. Book/older article dates, every other feed field and record order
+are unchanged. These are editorial labels, not verified first-publication dates;
+private source creation/update clocks were not rewritten or repinned.
+
+Exact source `5652e1c60f7b9a28f9f6f1d3b387c412071a9877`, public input
+`b79aebe2d71994d642270c837bba0be92e57261ba116410d74a75ebcc74bfb5c`,
+[native ARM64 CI 49865173904](https://github.com/kungfusaini/arcane-codex/actions/runs/49865173904).
+Manifest `1021cd86c5157165305005b619ff94714a6ed61bdc39d7b1efda303a53366442`;
+image archive `b94b22ea426d04d3af85a3593cd5d7366c821de54b4994a3255c751c592a96d8`.
+[Scoped publisher 49935484758](https://github.com/kungfusaini/aether/actions/runs/49935484758)
+delivered immutable image
+`ghcr.io/kungfusaini/arcanecodex@sha256:8ac00f67cdac297939ce2f5641334324a56c8eabcdbb82992604af56e57c8a67`,
+config `sha256:a5ec4c7de34eb35cbf21199feceaa51ee2e3d904a4b0d40142edf102c05ccae0`.
+Temporary registry authentication was removed. Lock `4f474070097b25552dc77b6e485d19550379a110`
+and image-only production commit `b3503202a5e191b9cb5d37b0ecdcc89e45c405c2`
+were installed by scoped overlays with broad deployment disabled/waited and its
+original active state restored. No all-services deployment was dispatched.
+Canonical production source was independently revalidated against GitHub before
+both switching and confirmation; sibling configuration and local dirty work were
+preserved.
+
+Validation: 62 unit tests, 17 Python boundary tests, typecheck, 65 local browser
+cases, 65 native CI cases and 11 focused Aether-staged browser cases pass.
+Final server-side public HTTPS verification checks all 997 served files
+(996 byte-identical plus the exact existing managed robots response), 82 canonical
+HTML bodies, 80 routes, 476 references and 196 redirect checks, privacy/feeds/CORS,
+unchanged analytics-script GET and signup OPTIONS 204. The actual public feed is
+byte-identical to the native candidate and independently checked for precisely the
+three dates. **No completed public-browser matrix is claimed**: final acceptance
+uses exact public-byte identity of the native-browser-validated UI.
+
+Confirmed server transaction and audit are retained at
+`/var/www/containers/.codex-release/20261216-full-main-5652e1c/publication-server/`
+and adjacent `server-audit/`. Active container
+`057d9c3d067acfa259834e1c1b71aa3e2b239bb2629c16577455523a951e0051`
+is read-only with no-new-privileges, three ephemeral tmpfs and no private mounts.
+All 41 pre-existing sibling container IDs were preserved; gateway received only a
+config-tested graceful reload. Confirmation was persisted before rollback-timer
+disarm. Local evidence is pinned at
+`~/.cache/arcane-codex/public-release/full-main-editorial-20261216-v1/`.
+
+Immediate rollback is the prior confirmed Classical image `faed3bf4`/config
+`91e58c29`; its exact image tag/archive and all four complete Compose files are
+hash-verified and retained under the new release root. No real signup/events,
+private repin, CDN purge, pruning or adjacent-site changes.
+
+## Verified release — Classical Music, 16 December 2026
 
 [Journey Through Classical Music](https://arcanecodex.dev/journey-through-classical-music/)
 is live with its selected artwork, writing, both playlists, and the shared
