@@ -1,5 +1,48 @@
 # Codex release ownership
 
+## Current accepted release — Classical Music in Atelier, 17 December 2026
+
+Journey Through Classical Music is now assigned to `art-and-culture` (Atelier),
+so existing discovery places its canonical card on Home and `/spaces/atelier/`.
+This changes only that page's `primarySpace`: no new Experiment type, reader
+classification/project presentation change, manual featuring, prose/media/clock
+change or global homepage-rule change. All other public data, including the
+three approved editorial dates from the preceding release, is unchanged.
+
+Isolated source `1d38a430f23b7dd172f6157824550f08a2a640fa` is the live `5652e1c`
+snapshot plus one source-hash pin; newer Colour Book work is excluded. Native
+ARM64 build [50023821965](https://github.com/kungfusaini/arcane-codex/actions/runs/50023821965)
+passed 65 browser cases. Eleven staged-browser cases include three new
+Home→reader→Atelier→reader/reload tests at 320/390/1440. The entire public bundle
+was compared to its predecessor and differs only at this page's placement.
+
+Input `7d8ac9552437002b09f456f5e2028c697cd181c37798d6b0ed2005b65d5dd70e`;
+manifest `f7f5ac6b32bebc5d478863128608fb0efc424697b4de8a4b3d049cd3bd2a20f4`.
+Scoped publisher [50027836098](https://github.com/kungfusaini/aether/actions/runs/50027836098)
+delivered immutable image
+`ghcr.io/kungfusaini/arcanecodex@sha256:79059f443bca0e53286373056ba25c823e9ab1de25b8be0edca719d83467ff3f`,
+config `sha256:caf622c7c3220028cb5e320f2446bd121ce8ed494d7a9ed5aadbe2a3219cfdd2`.
+Production source `9b1a4f2a834a1d4810c867bb7f251fda101bbd58` was independently
+verified before both apply and confirmation; broad workflow state was preserved.
+
+The autonomous server-side public audit verifies all 997 files (996 exact raw
+bodies plus the exact retained managed robots response), 82 canonical HTML bodies,
+80 routes, 476 references, 196 redirects, privacy/feeds/CORS, exactly one canonical
+card on Home under Atelier and one on the Space page, and exactly one feed-field
+change. All other fields of all 34 feed rows remain unchanged. Analytics script
+GET and signup OPTIONS remain unchanged; no real signup/event was sent. Final
+acceptance uses exact public byte identity of the native-validated UI; no public
+browser matrix is claimed. All 42 pre-existing sibling container IDs and other
+Compose inputs were preserved; only Codex was recreated and the unchanged gateway
+config-tested and gracefully reloaded. Active container
+`9073ea5df8f93ef8aaf357509e3a068b09d39673864e45b6e13e5fada0bd28fa` is hardened/read-only.
+Confirmation was persisted before the rollback timer was disarmed.
+
+Evidence and complete immediate rollback (prior full-main image `8ac00f67`/
+config `a5ec4c7d`, image archive and all four Compose files) are retained under
+`/var/www/containers/.codex-release/20261217-classical-atelier-1d38a43/`.
+No private repin, unrelated rollout, CDN purge or pruning occurred.
+
 ## Current accepted release — editorial dates and full main, 16 December 2026
 
 The full committed-main release is live. It preserves the Classical Music reader,
